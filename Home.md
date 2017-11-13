@@ -1,6 +1,6 @@
 ### Welcome to the Spartan Racing Electric Wiki
 
-This page was originally created for the software subteam, but we'd like to expand it to provide basic information for the entire team.  If you'd like to help work on it, please contact Rusty or Frank.
+This page was originally created for the software subteam, but we'd like to expand it to provide basic information for the entire team. To contribute, please contact Tim.
 
 ### Software Overview
 Please start with our software overview / CDR.  It explains the basic architecture of our software and electronics.
