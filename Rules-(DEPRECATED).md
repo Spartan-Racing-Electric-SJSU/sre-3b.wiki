@@ -1,4 +1,4 @@
-Rules Relevant to Software
+*GO READ THE NEWEST FSAE RULES AVAILABLE IN SDK OR DRIVE*
 
 T7.1.10 EV ONLY: The first 90% of the brake pedal travel may be used to regenerate brake energy without actuating the hydraulic brake system.
 The remaining brake pedal travel must directly actuate the hydraulic brake system, but brake energy regeneration may remain active.
