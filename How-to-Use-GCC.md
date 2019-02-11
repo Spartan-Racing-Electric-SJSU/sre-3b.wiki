@@ -1,4 +1,4 @@
-# How to "work" your project
+# GNU C Compiler
 
 For the lack of a better name, this tutorial will direct you through the steps of creating a working project end-to-end. You will need:  
 
